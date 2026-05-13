@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="hr" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vento | Premium Web Dizajn za Lokalne Biznise</title>
-    <meta name="description" content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
+    <meta name="description"
+        content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
     <link rel="icon" type="image/png" href="favicon.png">
 
     <!-- SEO: Canonical Link -->
@@ -14,14 +16,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vento.hr/">
     <meta property="og:title" content="Vento | Premium Web Dizajn za Lokalne Biznise">
-    <meta property="og:description" content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
+    <meta property="og:description"
+        content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
     <meta property="og:image" content="https://vento.hr/og-image.jpg">
 
     <!-- SEO: Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://vento.hr/">
     <meta name="twitter:title" content="Vento | Premium Web Dizajn za Lokalne Biznise">
-    <meta name="twitter:description" content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
+    <meta name="twitter:description"
+        content="Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.">
     <meta name="twitter:image" content="https://vento.hr/og-image.jpg">
 
     <!-- SEO: JSON-LD Schema Markup -->
@@ -88,7 +92,8 @@
     <!-- Google Fonts: Plus Jakarta Sans za moderan, čist izgled -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -107,7 +112,7 @@
                     },
                     colors: {
                         vento: {
-                            50:  '#f0fdfa',
+                            50: '#f0fdfa',
                             100: '#ccfbf1',
                             200: '#99f6e4',
                             300: '#5eead4',
@@ -142,10 +147,22 @@
         }
 
         /* Custom Scrollbar */
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #0a0a0a; }
-        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #14b8a6; }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #14b8a6;
+        }
 
         /* Glassmorphism */
         .glass {
@@ -165,7 +182,7 @@
         .glass-card:hover {
             border-color: rgba(20, 184, 166, 0.3);
             transform: translateY(-5px);
-            box-shadow: 0 16px 48px 0 rgba(20,184,166,0.08);
+            box-shadow: 0 16px 48px 0 rgba(20, 184, 166, 0.08);
         }
 
         /* Text Gradients */
@@ -217,7 +234,9 @@
             touch-action: none;
         }
 
-        #hero-globe-wrapper canvas:active { cursor: grabbing; }
+        #hero-globe-wrapper canvas:active {
+            cursor: grabbing;
+        }
 
         /* Large hero headline */
         .hero-headline {
@@ -231,7 +250,7 @@
         .hero-subheadline {
             font-size: clamp(0.95rem, 1.4vw, 1.1rem);
             line-height: 1.65;
-            color: rgba(255,255,255,0.5);
+            color: rgba(255, 255, 255, 0.5);
             font-weight: 400;
             max-width: 520px;
         }
@@ -252,20 +271,29 @@
         .scroll-indicator span {
             font-size: 0.6rem;
             letter-spacing: 0.25em;
-            color: rgba(255,255,255,0.4);
+            color: rgba(255, 255, 255, 0.4);
             text-transform: uppercase;
         }
 
         .scroll-line {
             width: 1px;
             height: 40px;
-            background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent);
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.4), transparent);
             animation: scrollPulse 2s ease-in-out infinite;
         }
 
         @keyframes scrollPulse {
-            0%, 100% { opacity: 0.3; transform: scaleY(1); }
-            50% { opacity: 1; transform: scaleY(1.2); }
+
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: scaleY(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scaleY(1.2);
+            }
         }
 
         /* Radial glow behind orbit */
@@ -276,15 +304,22 @@
             transform: translateY(-50%);
             width: 500px;
             height: 500px;
-            background: radial-gradient(circle, rgba(123,47,255,0.12) 0%, rgba(0,229,255,0.06) 50%, transparent 75%);
+            background: radial-gradient(circle, rgba(123, 47, 255, 0.12) 0%, rgba(0, 229, 255, 0.06) 50%, transparent 75%);
             z-index: 1;
             pointer-events: none;
         }
 
         /* Globe Markers CSS */
         @keyframes pulse-expand {
-            0%   { transform: scaleX(0.3) scaleY(0.3); opacity: 0.8; }
-            100% { transform: scaleX(1.5) scaleY(1.5); opacity: 0; }
+            0% {
+                transform: scaleX(0.3) scaleY(0.3);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: scaleX(1.5) scaleY(1.5);
+                opacity: 0;
+            }
         }
 
         /* ============================================================
@@ -305,7 +340,7 @@
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 8px 40px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.03) inset;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
             opacity: 0;
             white-space: nowrap;
         }
@@ -321,7 +356,7 @@
             border-radius: 100px;
             font-size: 0.8rem;
             font-weight: 600;
-            color: rgba(255,255,255,0.55);
+            color: rgba(255, 255, 255, 0.55);
             text-decoration: none;
             transition: color 0.2s ease, background 0.2s ease;
             letter-spacing: 0.01em;
@@ -329,13 +364,13 @@
 
         .island-link:hover {
             color: #fff;
-            background: rgba(255,255,255,0.06);
+            background: rgba(255, 255, 255, 0.06);
         }
 
         .island-separator {
             width: 1px;
             height: 16px;
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             margin: 0 4px;
         }
 
@@ -352,7 +387,7 @@
             text-decoration: none;
             letter-spacing: 0.01em;
             transition: filter 0.2s ease, transform 0.2s ease;
-            box-shadow: 0 4px 16px rgba(20,184,166,0.3);
+            box-shadow: 0 4px 16px rgba(20, 184, 166, 0.3);
         }
 
         .island-cta:hover {
@@ -362,12 +397,12 @@
 
         /* Pricing card highlight */
         .price-highlight {
-            background: linear-gradient(145deg, rgba(20,184,166,0.08) 0%, rgba(15,15,15,0.9) 100%);
-            border: 1px solid rgba(20,184,166,0.25) !important;
+            background: linear-gradient(145deg, rgba(20, 184, 166, 0.08) 0%, rgba(15, 15, 15, 0.9) 100%);
+            border: 1px solid rgba(20, 184, 166, 0.25) !important;
         }
 
         .price-highlight:hover {
-            border-color: rgba(20,184,166,0.5) !important;
+            border-color: rgba(20, 184, 166, 0.5) !important;
         }
 
         /* Bundle badge */
@@ -377,8 +412,8 @@
             gap: 6px;
             padding: 5px 12px;
             border-radius: 100px;
-            background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.15));
-            border: 1px solid rgba(20,184,166,0.2);
+            background: linear-gradient(135deg, rgba(20, 184, 166, 0.15), rgba(14, 165, 233, 0.15));
+            border: 1px solid rgba(20, 184, 166, 0.2);
             font-size: 0.72rem;
             font-weight: 700;
             color: #2dd4bf;
@@ -401,8 +436,8 @@
             width: 44px;
             height: 24px;
             border-radius: 100px;
-            background: rgba(255,255,255,0.1);
-            border: 1px solid rgba(255,255,255,0.15);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             position: relative;
             transition: background 0.3s ease;
             flex-shrink: 0;
@@ -419,13 +454,19 @@
             transition: transform 0.3s ease;
         }
 
-        input:checked ~ .toggle-track { background: linear-gradient(135deg, #14b8a6, #0ea5e9); border-color: transparent; }
-        input:checked ~ .toggle-track .toggle-thumb { transform: translateX(20px); }
+        input:checked~.toggle-track {
+            background: linear-gradient(135deg, #14b8a6, #0ea5e9);
+            border-color: transparent;
+        }
+
+        input:checked~.toggle-track .toggle-thumb {
+            transform: translateX(20px);
+        }
 
         /* Section divider */
         .section-divider {
             height: 1px;
-            background: linear-gradient(to right, transparent, rgba(255,255,255,0.05), transparent);
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.05), transparent);
         }
 
         /* About section quote */
@@ -433,7 +474,7 @@
             font-size: clamp(1.1rem, 2vw, 1.3rem);
             line-height: 1.8;
             font-style: italic;
-            color: rgba(255,255,255,0.75);
+            color: rgba(255, 255, 255, 0.75);
             position: relative;
         }
 
@@ -442,7 +483,7 @@
             display: block;
             font-size: 5rem;
             line-height: 0.8;
-            color: rgba(20,184,166,0.25);
+            color: rgba(20, 184, 166, 0.25);
             font-style: normal;
             margin-bottom: 0.5rem;
         }
@@ -464,7 +505,7 @@
             position: absolute;
             inset: -1px;
             border-radius: 17px;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         /* CTA section glow */
@@ -475,14 +516,21 @@
             transform: translateX(-50%);
             width: 600px;
             height: 300px;
-            background: radial-gradient(ellipse at bottom, rgba(20,184,166,0.15) 0%, transparent 70%);
+            background: radial-gradient(ellipse at bottom, rgba(20, 184, 166, 0.15) 0%, transparent 70%);
             pointer-events: none;
         }
 
         /* Island entrance animation */
         @keyframes islandDrop {
-            from { transform: translateX(-50%) translateY(-60px); opacity: 0; }
-            to   { transform: translateX(-50%) translateY(0);     opacity: 1; }
+            from {
+                transform: translateX(-50%) translateY(-60px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(-50%) translateY(0);
+                opacity: 1;
+            }
         }
 
         /* ============================================================
@@ -494,17 +542,22 @@
                 padding: 6px 6px 6px 14px;
                 gap: 12px;
             }
-            .island-links, .island-separator {
+
+            .island-links,
+            .island-separator {
                 display: none !important;
             }
+
             #floating-island svg {
                 width: 100px;
                 height: 28px;
             }
+
             .island-cta {
                 padding: 8px 16px;
                 font-size: 0.75rem;
             }
+
             .island-cta i {
                 font-size: 0.75rem !important;
             }
@@ -512,16 +565,37 @@
 
         /* Bundle banner animations */
         @keyframes bannerPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(20,184,166,0.0), 0 8px 32px rgba(20,184,166,0.12); }
-            50%       { box-shadow: 0 0 0 4px rgba(20,184,166,0.12), 0 8px 40px rgba(20,184,166,0.22); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.0), 0 8px 32px rgba(20, 184, 166, 0.12);
+            }
+
+            50% {
+                box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.12), 0 8px 40px rgba(20, 184, 166, 0.22);
+            }
         }
+
         @keyframes arrowBounce {
-            0%, 100% { transform: translateX(0); }
-            50%       { transform: translateX(5px); }
+
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+
+            50% {
+                transform: translateX(5px);
+            }
         }
+
         @keyframes shimmer {
-            0%   { background-position: -200% 0; }
-            100% { background-position: 200% 0; }
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
         }
 
         .bundle-banner {
@@ -536,32 +610,36 @@
             gap: 20px;
             text-decoration: none;
             cursor: pointer;
-            background: linear-gradient(135deg, rgba(20,184,166,0.10), rgba(14,165,233,0.07));
-            border: 1.5px solid rgba(20,184,166,0.30);
+            background: linear-gradient(135deg, rgba(20, 184, 166, 0.10), rgba(14, 165, 233, 0.07));
+            border: 1.5px solid rgba(20, 184, 166, 0.30);
             animation: bannerPulse 2.8s ease-in-out infinite;
             transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
             position: relative;
             overflow: hidden;
         }
+
         .bundle-banner::before {
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(90deg, transparent 0%, rgba(20,184,166,0.07) 50%, transparent 100%);
+            background: linear-gradient(90deg, transparent 0%, rgba(20, 184, 166, 0.07) 50%, transparent 100%);
             background-size: 200% 100%;
             animation: shimmer 3s linear infinite;
             pointer-events: none;
         }
+
         .bundle-banner:hover {
             transform: translateY(-2px) scale(1.012);
-            border-color: rgba(20,184,166,0.6);
-            background: linear-gradient(135deg, rgba(20,184,166,0.16), rgba(14,165,233,0.11));
-            box-shadow: 0 0 0 4px rgba(20,184,166,0.12), 0 12px 40px rgba(20,184,166,0.28);
+            border-color: rgba(20, 184, 166, 0.6);
+            background: linear-gradient(135deg, rgba(20, 184, 166, 0.16), rgba(14, 165, 233, 0.11));
+            box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.12), 0 12px 40px rgba(20, 184, 166, 0.28);
             animation: none;
         }
+
         .bundle-banner:hover .banner-arrow {
             animation: arrowBounce 0.6s ease-in-out infinite;
         }
+
         .bundle-banner:active {
             transform: translateY(0) scale(0.99);
         }
@@ -573,10 +651,12 @@
                 padding: 18px;
                 gap: 16px;
             }
-            .bundle-banner > div:first-child {
+
+            .bundle-banner>div:first-child {
                 align-items: flex-start;
             }
-            .bundle-banner > div:last-child {
+
+            .bundle-banner>div:last-child {
                 width: 100%;
                 justify-content: space-between;
                 margin-top: 4px;
@@ -584,15 +664,26 @@
         }
 
         /* GSAP hidden state */
-        .gsap-reveal { opacity: 0; visibility: hidden; }
+        .gsap-reveal {
+            opacity: 0;
+            visibility: hidden;
+        }
 
         /* ============================================================
            SHINE BORDER — rotating glow border for benefit cards
         ============================================================ */
         @keyframes shine-pulse {
-            0%   { background-position: 0% 0%; }
-            50%  { background-position: 100% 100%; }
-            100% { background-position: 0% 0%; }
+            0% {
+                background-position: 0% 0%;
+            }
+
+            50% {
+                background-position: 100% 100%;
+            }
+
+            100% {
+                background-position: 0% 0%;
+            }
         }
 
         .shine-border {
@@ -603,13 +694,12 @@
             content: "";
             position: absolute;
             inset: 0;
-            border-radius: 1rem; /* matches rounded-2xl */
+            border-radius: 1rem;
+            /* matches rounded-2xl */
             padding: 1.5px;
-            background-image: radial-gradient(
-                transparent, transparent,
-                #2dd4bf, #0ea5e9, #14b8a6, #0ea5e9, #2dd4bf,
-                transparent, transparent
-            );
+            background-image: radial-gradient(transparent, transparent,
+                    #2dd4bf, #0ea5e9, #14b8a6, #0ea5e9, #2dd4bf,
+                    transparent, transparent);
             background-size: 300% 300%;
             -webkit-mask:
                 linear-gradient(#fff 0 0) content-box,
@@ -637,8 +727,8 @@
         #contact-form input:focus,
         #contact-form select:focus,
         #contact-form textarea:focus {
-            border-color: rgba(20,184,166,0.4) !important;
-            background: rgba(255,255,255,0.08) !important;
+            border-color: rgba(20, 184, 166, 0.4) !important;
+            background: rgba(255, 255, 255, 0.08) !important;
         }
 
         #contact-form select option {
@@ -658,9 +748,17 @@
         }
 
         @keyframes formSuccessIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to   { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
+
         .form-msg-animate {
             animation: formSuccessIn 0.4s ease-out;
         }
@@ -673,27 +771,34 @@
                 grid-template-columns: 1fr !important;
                 gap: 16px !important;
             }
+
             #contact-form input,
             #contact-form select,
             #contact-form textarea {
                 padding: 14px 16px !important;
-                font-size: 16px !important; /* prevents iOS zoom */
+                font-size: 16px !important;
+                /* prevents iOS zoom */
                 border-radius: 14px !important;
             }
+
             #contact-form label {
                 font-size: 0.82rem;
             }
+
             #contact-form button[type="submit"] {
                 padding: 16px 20px !important;
                 font-size: 1rem !important;
                 border-radius: 14px !important;
             }
+
             #contact-form {
                 padding: 0 4px;
             }
+
             #kontakt .text-4xl {
                 font-size: 2rem !important;
             }
+
             #kontakt .mb-10 {
                 margin-bottom: 2rem !important;
             }
@@ -703,12 +808,47 @@
             #kontakt {
                 padding-top: 4rem !important;
             }
+
             #contact-form textarea {
                 min-height: 120px;
             }
         }
+
+        /* ============================================================
+           PORTFOLIO SECTION
+        ============================================================ */
+        .portfolio-iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 1280px;
+            height: 1000px;
+            border: none;
+            pointer-events: none;
+            transform-origin: top left;
+        }
+
+        .portfolio-card {
+            width: min(380px, 85vw);
+            border: none !important;
+            background: rgb(11, 11, 11) !important;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6) !important;
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.5s ease !important;
+        }
+
+        .portfolio-card:hover,
+        .portfolio-card.glass-card:hover {
+            transform: scale(1.045) !important;
+            box-shadow:
+                0 0 40px 12px rgba(14, 165, 233, 0.11),
+                0 0 90px 35px rgba(14, 165, 233, 0.05),
+                0 0 140px 60px rgba(14, 165, 233, 0.025),
+                0 22px 60px rgba(0, 0, 0, 0.75) !important;
+            border: none !important;
+        }
     </style>
 </head>
+
 <body class="antialiased selection:bg-vento-500 selection:text-white">
 
     <!-- ============================================================
@@ -716,10 +856,12 @@
     ============================================================ -->
     <nav id="floating-island" role="navigation" aria-label="Plutajuća navigacija">
         <!-- Vento Logo SVG (transparent, no background) -->
-        <svg width="130" height="36" viewBox="20 42 420 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 mr-0.5" aria-label="Vento">
-            <circle cx="50" cy="81" r="15" fill="white"/>
-            <rect x="90" y="60" width="30" height="85" rx="15" transform="rotate(35 90 60)" fill="white"/>
-            <text x="140" y="125" fill="white" style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 95px; letter-spacing: -3px;">vento</text>
+        <svg width="130" height="36" viewBox="20 42 420 112" fill="none" xmlns="http://www.w3.org/2000/svg"
+            class="shrink-0 mr-0.5" aria-label="Vento">
+            <circle cx="50" cy="81" r="15" fill="white" />
+            <rect x="90" y="60" width="30" height="85" rx="15" transform="rotate(35 90 60)" fill="white" />
+            <text x="140" y="125" fill="white"
+                style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 95px; letter-spacing: -3px;">vento</text>
         </svg>
         <a href="#kontakt" class="island-cta ml-2" id="island-contact-btn">
             Kontaktirajte nas
@@ -746,15 +888,18 @@
 
             <!-- COBE Globe -->
             <div id="hero-globe-wrapper">
-                <canvas id="globe-canvas" style="width:100%;height:100%;opacity:0;transition:opacity 1.2s ease;"></canvas>
+                <canvas id="globe-canvas"
+                    style="width:100%;height:100%;opacity:0;transition:opacity 1.2s ease;"></canvas>
                 <div id="globe-markers-container" style="position:absolute;inset:0;pointer-events:none;"></div>
             </div>
 
             <!-- Bottom gradient fade -->
-            <div class="absolute inset-x-0 bottom-0 h-48 z-10" style="background: linear-gradient(to bottom, transparent, #050508);"></div>
+            <div class="absolute inset-x-0 bottom-0 h-48 z-10"
+                style="background: linear-gradient(to bottom, transparent, #050508);"></div>
 
             <!-- Hero Content -->
-            <div class="relative w-full z-20" style="padding-top: clamp(80px, 10vh, 130px); padding-bottom: clamp(60px, 8vh, 100px);">
+            <div class="relative w-full z-20"
+                style="padding-top: clamp(80px, 10vh, 130px); padding-bottom: clamp(60px, 8vh, 100px);">
                 <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
 
                     <!-- Main Headline -->
@@ -766,14 +911,15 @@
 
                     <!-- Subheadline -->
                     <p class="hero-subheadline mt-6 gsap-hero">
-                        Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.
+                        Pomažemo lokalnim biznisima da privuku više klijenata kroz profesionalan web dizajn i ciljanu
+                        Google optimizaciju. Bez kompliciranja, fokusirani na vaše rezultate.
                     </p>
 
                     <!-- Single CTA -->
                     <div class="mt-8 gsap-hero">
                         <a href="#cijene" id="hero-cta-btn"
-                           class="inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-bold tracking-wide transition-all group hover:brightness-110 hover:scale-105"
-                           style="background: linear-gradient(135deg, #14b8a6, #0ea5e9); color:#fff; box-shadow: 0 6px 30px rgba(20,184,166,0.35);">
+                            class="inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-bold tracking-wide transition-all group hover:brightness-110 hover:scale-105"
+                            style="background: linear-gradient(135deg, #14b8a6, #0ea5e9); color:#fff; box-shadow: 0 6px 30px rgba(20,184,166,0.35);">
                             Pogledaj ponudu
                             <i class="ph ph-arrow-right group-hover:translate-x-1 transition-transform text-base"></i>
                         </a>
@@ -794,8 +940,10 @@
         <section id="zasto-mi" class="py-24 relative bg-dark-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16 gsap-fade-up">
-                    <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Web stranice koje <span class="text-gradient-brand">donose klijente.</span></h2>
-                    <p class="text-gray-300 max-w-2xl mx-auto">Jasna strategija, provjereni rezultati i transparentan pristup svakom projektu.</p>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Web stranice koje <span
+                            class="text-gradient-brand">donose klijente.</span></h2>
+                    <p class="text-gray-300 max-w-2xl mx-auto">Jasna strategija, provjereni rezultati i transparentan
+                        pristup svakom projektu.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -803,14 +951,19 @@
                     <!-- Card 1: Zašto trebate web? -->
                     <div class="gsap-stagger-card h-full">
                         <div class="glass-card shine-border rounded-2xl p-8 flex flex-col h-full">
-                            <div class="benefit-icon-wrap" style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
+                            <div class="benefit-icon-wrap"
+                                style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
                                 <i class="ph ph-browser text-3xl text-vento-400"></i>
                             </div>
                             <h3 class="text-xl font-bold mb-3">Zašto trebate web?</h3>
                             <p class="text-gray-300 leading-relaxed text-sm flex-grow mb-5">
-                                Vaša web stranica je temelj vašeg poslovanja. Ona gradi povjerenje, prezentira vaše usluge u najboljem svjetlu i radi za vas <strong class="text-white font-semibold">24/7</strong>. Ne prepuštajte klijente konkurenciji samo zato jer vas ne mogu pronaći online.
+                                Vaša web stranica je temelj vašeg poslovanja. Ona gradi povjerenje, prezentira vaše
+                                usluge u najboljem svjetlu i radi za vas <strong
+                                    class="text-white font-semibold">24/7</strong>. Ne prepuštajte klijente konkurenciji
+                                samo zato jer vas ne mogu pronaći online.
                             </p>
-                            <a href="zasto-web.html" class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
+                            <a href="zasto-web.html"
+                                class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
                                 (Saznaj više) <i class="ph ph-arrow-right"></i>
                             </a>
                         </div>
@@ -819,14 +972,19 @@
                     <!-- Card 2: Zašto trebate Google Business Profile? -->
                     <div class="gsap-stagger-card h-full">
                         <div class="glass-card shine-border rounded-2xl p-8 flex flex-col h-full">
-                            <div class="benefit-icon-wrap" style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
+                            <div class="benefit-icon-wrap"
+                                style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
                                 <i class="ph ph-map-pin text-3xl text-vento-400"></i>
                             </div>
                             <h3 class="text-xl font-bold mb-3">Zašto trebate Google Business Profile?</h3>
                             <p class="text-gray-300 leading-relaxed text-sm flex-grow mb-5">
-                                Većina lokalnih pretraga završava pozivom ili dolaskom na lokaciju. Biti <strong class="text-white font-semibold">prvi na Google karti</strong> znači da vas kupci pronalaze točno u trenutku kad trebaju vašu uslugu. Optimiziran profil ključan je za lokalnu dominaciju.
+                                Većina lokalnih pretraga završava pozivom ili dolaskom na lokaciju. Biti <strong
+                                    class="text-white font-semibold">prvi na Google karti</strong> znači da vas kupci
+                                pronalaze točno u trenutku kad trebaju vašu uslugu. Optimiziran profil ključan je za
+                                lokalnu dominaciju.
                             </p>
-                            <a href="zasto-gbp.html" class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
+                            <a href="zasto-gbp.html"
+                                class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
                                 (Saznaj više) <i class="ph ph-arrow-right"></i>
                             </a>
                         </div>
@@ -835,14 +993,19 @@
                     <!-- Card 3: Web + GBP -->
                     <div class="gsap-stagger-card h-full">
                         <div class="glass-card shine-border rounded-2xl p-8 flex flex-col h-full">
-                            <div class="benefit-icon-wrap" style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
+                            <div class="benefit-icon-wrap"
+                                style="background: linear-gradient(135deg, rgba(20,184,166,0.15), rgba(14,165,233,0.1));">
                                 <i class="ph ph-lightning text-3xl text-vento-400"></i>
                             </div>
                             <h3 class="text-xl font-bold mb-3">Web + GBP</h3>
                             <p class="text-gray-300 leading-relaxed text-sm flex-grow mb-5">
-                                Spojite profesionalnu web stranicu s optimiziranim Google profilom za maksimalne rezultate. GBP donosi brze lokalne upite, dok web stranica profesionalno zatvara prodaju. Ovo je <strong class="text-white font-semibold">ultimativni sustav za rast</strong>.
+                                Spojite profesionalnu web stranicu s optimiziranim Google profilom za maksimalne
+                                rezultate. GBP donosi brze lokalne upite, dok web stranica profesionalno zatvara
+                                prodaju. Ovo je <strong class="text-white font-semibold">ultimativni sustav za
+                                    rast</strong>.
                             </p>
-                            <a href="web-plus-gbp.html" class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
+                            <a href="web-plus-gbp.html"
+                                class="inline-flex items-center gap-2 text-vento-400 font-bold text-sm hover:text-vento-300 transition-colors mt-auto w-fit">
                                 (Saznaj više) <i class="ph ph-arrow-right"></i>
                             </a>
                         </div>
@@ -860,17 +1023,21 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16 gsap-fade-up">
                     <p class="text-xs font-bold tracking-widest text-vento-400 uppercase mb-3">Transparentno i jasno</p>
-                    <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Cijena izrade web stranice i <span class="text-gradient-brand">GBP optimizacije.</span></h2>
-                    <p class="text-gray-300 max-w-2xl mx-auto">Bez skrivenih troškova. Odaberite ono što odgovara vašem biznisu i rastite s nama.</p>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Cijena izrade web stranice i <span
+                            class="text-gradient-brand">GBP optimizacije.</span></h2>
+                    <p class="text-gray-300 max-w-2xl mx-auto">Bez skrivenih troškova. Odaberite ono što odgovara vašem
+                        biznisu i rastite s nama.</p>
                 </div>
 
                 <!-- GBP Addon Banner -->
                 <div class="mb-10 gsap-fade-up">
-                    <a href="#kontakt" data-service="Web + Google Business Profile optimizacija" class="bundle-banner pricing-service-btn" id="bundle-banner-cta">
+                    <a href="#kontakt" data-service="Web + Google Business Profile optimizacija"
+                        class="bundle-banner pricing-service-btn" id="bundle-banner-cta">
 
                         <!-- Left: icon + text -->
                         <div class="flex items-center gap-4 flex-1 min-w-0">
-                            <div class="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style="background:linear-gradient(135deg,rgba(20,184,166,0.25),rgba(14,165,233,0.15)); border:1px solid rgba(20,184,166,0.3);">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center shrink-0"
+                                style="background:linear-gradient(135deg,rgba(20,184,166,0.25),rgba(14,165,233,0.15)); border:1px solid rgba(20,184,166,0.3);">
                                 <i class="ph-fill ph-lightning text-vento-400 text-[1.3rem]"></i>
                             </div>
                             <div>
@@ -891,7 +1058,8 @@
                                 <i class="ph-fill ph-tag"></i>
                                 Uštedite 20€/mj
                             </span>
-                            <div class="banner-arrow flex items-center justify-center w-9 h-9 rounded-full shrink-0" style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); box-shadow:0 4px 14px rgba(20,184,166,0.4);">
+                            <div class="banner-arrow flex items-center justify-center w-9 h-9 rounded-full shrink-0"
+                                style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); box-shadow:0 4px 14px rgba(20,184,166,0.4);">
                                 <i class="ph ph-arrow-right text-white text-[1rem]"></i>
                             </div>
                         </div>
@@ -904,7 +1072,8 @@
                     <!-- Package 1: Landing Stranica -->
                     <div class="glass-card rounded-3xl p-8 relative overflow-hidden gsap-pricing flex flex-col">
                         <div class="flex items-center gap-3 mb-6">
-                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.15);">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.15);">
                                 <i class="ph ph-layout text-vento-400 text-xl"></i>
                             </div>
                             <div>
@@ -919,32 +1088,50 @@
                                 <span class="text-gray-400 text-sm">izrada</span>
                             </div>
                             <div class="text-vento-400 font-semibold mt-1 text-sm">+ 30€ / mj. održavanje</div>
-                            <div class="mt-2 text-xs text-gray-400">S GBP paketom: <span class="text-vento-400 font-bold">109€/mj</span> umjesto 129€</div>
+                            <div class="mt-2 text-xs text-gray-400">S GBP paketom: <span
+                                    class="text-vento-400 font-bold">109€/mj</span> umjesto 129€</div>
                         </div>
 
                         <ul class="space-y-3 mb-8 text-sm text-gray-300">
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>1 Stranica</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Moderan dizajn</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Kontakt forma</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Prilagođeno za mobitele</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Tehničko održavanje i hosting</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Osnovni (Basic) SEO</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>1 Stranica</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Moderan dizajn
+                            </li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Kontakt forma
+                            </li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Prilagođeno za
+                                mobitele</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Tehničko
+                                održavanje i hosting</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Osnovni (Basic)
+                                SEO</li>
                         </ul>
 
-                        <a href="#kontakt" data-service="Landing stranica" class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center bg-white/8 hover:bg-white/15 text-white font-semibold transition-all border border-white/8 hover:border-white/20">Odaberi Landing</a>
+                        <a href="#kontakt" data-service="Landing stranica"
+                            class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center bg-white/8 hover:bg-white/15 text-white font-semibold transition-all border border-white/8 hover:border-white/20">Odaberi
+                            Landing</a>
                     </div>
 
                     <!-- Package 2: Custom Web (highlighted / recommended) -->
-                    <div class="glass-card price-highlight rounded-3xl p-8 relative overflow-hidden gsap-pricing flex flex-col">
+                    <div
+                        class="glass-card price-highlight rounded-3xl p-8 relative overflow-hidden gsap-pricing flex flex-col">
                         <!-- Top accent bar -->
-                        <div class="absolute top-0 left-0 w-full h-1 rounded-t-3xl" style="background:linear-gradient(to right, #14b8a6, #0ea5e9);"></div>
+                        <div class="absolute top-0 left-0 w-full h-1 rounded-t-3xl"
+                            style="background:linear-gradient(to right, #14b8a6, #0ea5e9);"></div>
                         <!-- Popular badge -->
                         <div class="absolute top-4 right-5">
-                            <span class="text-xs font-bold px-3 py-1 rounded-full" style="background:rgba(20,184,166,0.15); color:#2dd4bf; border:1px solid rgba(20,184,166,0.2);">Preporučeno</span>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full"
+                                style="background:rgba(20,184,166,0.15); color:#2dd4bf; border:1px solid rgba(20,184,166,0.2);">Preporučeno</span>
                         </div>
 
                         <div class="flex items-center gap-3 mb-6 mt-2">
-                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.2);">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.2);">
                                 <i class="ph ph-cube text-vento-400 text-xl"></i>
                             </div>
                             <div>
@@ -959,26 +1146,39 @@
                                 <span class="text-gray-400 text-sm">po podstranici</span>
                             </div>
                             <div class="text-vento-400 font-semibold mt-1 text-sm">+ 30€ / mj. održavanje</div>
-                            <div class="mt-2 text-xs text-gray-400">S GBP paketom: <span class="text-vento-400 font-bold">109€/mj</span> umjesto 129€</div>
+                            <div class="mt-2 text-xs text-gray-400">S GBP paketom: <span
+                                    class="text-vento-400 font-bold">109€/mj</span> umjesto 129€</div>
                         </div>
 
                         <ul class="space-y-3 mb-8 text-sm text-gray-300">
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Sve pogodnosti iz besplatnog paketa</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Neograničen broj podstranica</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Premium dizajn</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Napredna SEO optimizacija</li>
-                            <li class="flex items-center gap-3"><i class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Tehničko održavanje i hosting</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Sve pogodnosti
+                                iz besplatnog paketa</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Neograničen broj
+                                podstranica</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Premium dizajn
+                            </li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Napredna SEO
+                                optimizacija</li>
+                            <li class="flex items-center gap-3"><i
+                                    class="ph-fill ph-check-circle text-vento-400 text-lg shrink-0"></i>Tehničko
+                                održavanje i hosting</li>
                         </ul>
 
                         <a href="#kontakt" data-service="Custom web"
-                           class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center font-bold transition-all hover:brightness-110"
-                           style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); color:#fff; box-shadow:0 4px 20px rgba(20,184,166,0.3);">Odaberi Custom</a>
+                            class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center font-bold transition-all hover:brightness-110"
+                            style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); color:#fff; box-shadow:0 4px 20px rgba(20,184,166,0.3);">Odaberi
+                            Custom</a>
                     </div>
 
                     <!-- Package 3: Google Business Profile -->
                     <div class="glass-card rounded-3xl p-8 relative overflow-hidden gsap-pricing flex flex-col">
                         <div class="flex items-center gap-3 mb-6">
-                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
                                 <i class="ph ph-google-logo text-white text-xl"></i>
                             </div>
                             <div>
@@ -992,7 +1192,8 @@
                                 <span class="text-5xl font-extrabold text-white">99€</span>
                                 <span class="text-gray-400 text-sm">mjesečno</span>
                             </div>
-                            <div class="text-vento-400 font-semibold mt-1 text-sm">Neovisno ili kao dodatak (109€/mj)</div>
+                            <div class="text-vento-400 font-semibold mt-1 text-sm">Neovisno ili kao dodatak (109€/mj)
+                            </div>
                         </div>
 
                         <ul class="space-y-3 mb-8 text-sm text-gray-300">
@@ -1018,13 +1219,107 @@
                             </li>
                         </ul>
 
-                        <a href="#kontakt" data-service="Google Business Profile optimizacija" class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center bg-white/8 hover:bg-white/15 text-white font-semibold transition-all border border-white/8 hover:border-white/20">Dodaj GBP uslugu</a>
+                        <a href="#kontakt" data-service="Google Business Profile optimizacija"
+                            class="pricing-service-btn mt-auto block w-full py-3 rounded-xl text-center bg-white/8 hover:bg-white/15 text-white font-semibold transition-all border border-white/8 hover:border-white/20">Dodaj
+                            GBP uslugu</a>
                     </div>
 
                 </div>
             </div>
         </section>
 
+        <div class="section-divider"></div>
+
+        <!-- ============================================================
+             SECTION: PORTFOLIO
+        ============================================================ -->
+        <section id="portfolio" class="py-24 relative bg-dark-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section header -->
+                <div class="text-center mb-16 gsap-fade-up">
+                    <p class="text-xs font-bold tracking-widest text-vento-400 uppercase mb-3">Naši radovi</p>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">
+                        Stranice koje smo <span class="text-gradient-brand">izradili.</span>
+                    </h2>
+                    <p class="text-gray-300 max-w-2xl mx-auto">Svaki projekt je priča za sebe — moderan dizajn, brza izvedba i fokus na privlačenje klijenata. Prijeđite mišem za pregled.</p>
+                </div>
+
+                <!-- Cards (3 visible) -->
+                <div style="overflow-y: visible; padding: 50px 0; margin: -50px 0;">
+                    <div class="flex flex-wrap gap-6 justify-center">
+
+                        <!-- Card 1: DT Elektrik -->
+                        <a href="https://dtelektrik.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="portfolio-card glass-card rounded-2xl block" style="text-decoration:none; cursor:pointer;">
+                            <div class="portfolio-preview relative" style="height:290px; overflow:hidden; background:#060606; border-radius:16px 16px 0 0;">
+                                <iframe src="https://dtelektrik.netlify.app" class="portfolio-iframe" title="DT Elektrik preview" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+                                <div class="absolute inset-0 pointer-events-none" style="z-index:1;"></div>
+                                <div class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold pointer-events-none"
+                                    style="z-index:2; background:linear-gradient(135deg,rgba(20,184,166,0.3),rgba(14,165,233,0.3)); border:1px solid rgba(45,212,191,0.55); color:#2dd4bf; backdrop-filter:blur(8px);">
+                                    Elektroinstalater
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-1 text-white">DT Elektrik</h3>
+                                <p class="text-vento-400 text-sm font-semibold mb-3">Elektroinstalater</p>
+                                <p class="text-gray-400 text-sm leading-relaxed">Moderan web za elektroinstalatere s fokusom na povjerenje i brzu konverziju klijenata.</p>
+                            </div>
+                        </a>
+
+                        <!-- Card 2: Barbershop Fellas -->
+                        <a href="https://barbershopfellas.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="portfolio-card glass-card rounded-2xl block" style="text-decoration:none; cursor:pointer;">
+                            <div class="portfolio-preview relative" style="height:290px; overflow:hidden; background:#060606; border-radius:16px 16px 0 0;">
+                                <iframe src="https://barbershopfellas.netlify.app" class="portfolio-iframe" title="Barbershop Fellas preview" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+                                <div class="absolute inset-0 pointer-events-none" style="z-index:1;"></div>
+                                <div class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold pointer-events-none"
+                                    style="z-index:2; background:linear-gradient(135deg,rgba(20,184,166,0.3),rgba(14,165,233,0.3)); border:1px solid rgba(45,212,191,0.55); color:#2dd4bf; backdrop-filter:blur(8px);">
+                                    Frizerski salon
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-1 text-white">Barbershop Fellas</h3>
+                                <p class="text-vento-400 text-sm font-semibold mb-3">Frizerski salon</p>
+                                <p class="text-gray-400 text-sm leading-relaxed">Stilski web za barbershop koji privlači nove klijente i prikazuje atmosferu salona.</p>
+                            </div>
+                        </a>
+
+                        <!-- Card 3: Vatroalarm -->
+                        <a href="https://vatroalarm.netlify.app" target="_blank" rel="noopener noreferrer"
+                            class="portfolio-card glass-card rounded-2xl block" style="text-decoration:none; cursor:pointer;">
+                            <div class="portfolio-preview relative" style="height:290px; overflow:hidden; background:#060606; border-radius:16px 16px 0 0;">
+                                <iframe src="https://vatroalarm.netlify.app" class="portfolio-iframe" title="Vatroalarm preview" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+                                <div class="absolute inset-0 pointer-events-none" style="z-index:1;"></div>
+                                <div class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold pointer-events-none"
+                                    style="z-index:2; background:linear-gradient(135deg,rgba(20,184,166,0.3),rgba(14,165,233,0.3)); border:1px solid rgba(45,212,191,0.55); color:#2dd4bf; backdrop-filter:blur(8px);">
+                                    Vatrogasni servis
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-1 text-white">Vatroalarm</h3>
+                                <p class="text-vento-400 text-sm font-semibold mb-3">Vatrogasni servis</p>
+                                <p class="text-gray-400 text-sm leading-relaxed">Profesionalna stranica za tvrtku vatrogasne zaštite s jasnim pozivima na akciju.</p>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- CTA button -->
+                <div class="text-center mt-12">
+                    <a href="portfolio.html"
+                        class="inline-flex items-center gap-2 font-bold text-sm text-white transition-all duration-300 hover:brightness-110 hover:scale-105"
+                        style="padding:14px 36px; border-radius:100px; background:linear-gradient(135deg,#14b8a6,#0ea5e9); box-shadow:0 4px 24px rgba(14,165,233,0.28);">
+                        Pogledaj cijeli portfolio
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
 
     </main>
     <!-- End of main content -->
@@ -1033,7 +1328,8 @@
     <!-- ============================================================
          FOOTER / FINAL CTA
     ============================================================ -->
-    <footer id="kontakt" class="relative overflow-hidden pt-24 pb-10" style="background:#050508; border-top:1px solid rgba(255,255,255,0.05);">
+    <footer id="kontakt" class="relative overflow-hidden pt-24 pb-10"
+        style="background:#050508; border-top:1px solid rgba(255,255,255,0.05);">
         <div class="cta-glow"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -1045,11 +1341,13 @@
                     Spremni na<br><span class="text-gradient-brand">nove klijente?</span>
                 </h2>
                 <p class="text-gray-300 mb-10 text-lg leading-relaxed max-w-xl mx-auto">
-                    Javite se za besplatne konzultacije. Bez obaveza, samo iskren savjet o tome što je najbolje za vaš biznis.
+                    Javite se za besplatne konzultacije. Bez obaveza, samo iskren savjet o tome što je najbolje za vaš
+                    biznis.
                 </p>
 
                 <!-- Web3Forms Contact Form -->
-                <form action="https://api.web3forms.com/submit" method="POST" id="contact-form" class="text-left max-w-2xl mx-auto">
+                <form action="https://api.web3forms.com/submit" method="POST" id="contact-form"
+                    class="text-left max-w-2xl mx-auto">
                     <input type="hidden" name="access_key" value="ba505814-a4f2-4bd8-974f-efbd117347e2">
                     <input type="hidden" name="subject" value="Novi upit s Vento web stranice">
                     <input type="hidden" name="from_name" value="Vento Web">
@@ -1059,39 +1357,44 @@
                         <div>
                             <label for="contact-name" class="block text-sm font-semibold text-gray-300 mb-2">Ime</label>
                             <input type="text" name="name" id="contact-name" required placeholder="Vaše ime"
-                                   class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
-                                   style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
+                                class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
+                                style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
                         </div>
 
                         <!-- Broj telefona -->
                         <div>
-                            <label for="contact-phone" class="block text-sm font-semibold text-gray-300 mb-2">Broj telefona</label>
+                            <label for="contact-phone" class="block text-sm font-semibold text-gray-300 mb-2">Broj
+                                telefona</label>
                             <input type="tel" name="phone" id="contact-phone" placeholder="Vaš broj telefona"
-                                   class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
-                                   style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
+                                class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
+                                style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
                         <!-- E-mail -->
                         <div>
-                            <label for="contact-email" class="block text-sm font-semibold text-gray-300 mb-2">E-mail adresa</label>
+                            <label for="contact-email" class="block text-sm font-semibold text-gray-300 mb-2">E-mail
+                                adresa</label>
                             <input type="email" name="email" id="contact-email" required placeholder="vasa@email.com"
-                                   class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
-                                   style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
+                                class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
+                                style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
                         </div>
 
                         <!-- Odaberi uslugu -->
                         <div>
-                            <label for="contact-service" class="block text-sm font-semibold text-gray-300 mb-2">Odaberi uslugu</label>
+                            <label for="contact-service" class="block text-sm font-semibold text-gray-300 mb-2">Odaberi
+                                uslugu</label>
                             <select name="service" id="contact-service" required
-                                    class="w-full px-4 py-3.5 rounded-xl text-white text-sm outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50 appearance-none cursor-pointer"
-                                    style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%239ca3af%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><polyline points=%226 9 12 15 18 9%22/></svg>'); background-repeat:no-repeat; background-position:right 16px center;">
+                                class="w-full px-4 py-3.5 rounded-xl text-white text-sm outline-none transition-all duration-300 focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50 appearance-none cursor-pointer"
+                                style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%239ca3af%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><polyline points=%226 9 12 15 18 9%22/></svg>'); background-repeat:no-repeat; background-position:right 16px center;">
                                 <option value="" disabled selected style="color:#6b7280;">Odaberite uslugu...</option>
                                 <option value="Landing stranica">Landing stranica</option>
                                 <option value="Custom web">Custom web</option>
-                                <option value="Google Business Profile optimizacija">Google Business Profile optimizacija</option>
-                                <option value="Web + Google Business Profile optimizacija">Web + Google Business Profile optimizacija</option>
+                                <option value="Google Business Profile optimizacija">Google Business Profile
+                                    optimizacija</option>
+                                <option value="Web + Google Business Profile optimizacija">Web + Google Business Profile
+                                    optimizacija</option>
                                 <option value="Besplatne konzultacije">Besplatne konzultacije</option>
                             </select>
                         </div>
@@ -1099,26 +1402,34 @@
 
                     <!-- Vaša poruka -->
                     <div class="mb-6">
-                        <label for="contact-message" class="block text-sm font-semibold text-gray-300 mb-2">Vaša poruka</label>
-                        <textarea name="message" id="contact-message" required rows="5" placeholder="Opišite nam svoj projekt ili pitanje..."
-                                  class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 resize-none focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
-                                  style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);"></textarea>
+                        <label for="contact-message" class="block text-sm font-semibold text-gray-300 mb-2">Vaša
+                            poruka</label>
+                        <textarea name="message" id="contact-message" required rows="5"
+                            placeholder="Opišite nam svoj projekt ili pitanje..."
+                            class="w-full px-4 py-3.5 rounded-xl text-white text-sm placeholder-gray-500 outline-none transition-all duration-300 resize-none focus:ring-2 focus:ring-vento-400/50 focus:border-vento-400/50"
+                            style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);"></textarea>
                     </div>
 
                     <!-- Submit Button -->
                     <button type="submit" id="footer-cta-btn"
-                            class="w-full inline-flex items-center justify-center gap-3 px-10 py-4 rounded-xl font-bold text-base transition-all hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98]"
-                            style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); color:#fff; box-shadow:0 8px 40px rgba(20,184,166,0.35);">
+                        class="w-full inline-flex items-center justify-center gap-3 px-10 py-4 rounded-xl font-bold text-base transition-all hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98]"
+                        style="background:linear-gradient(135deg,#14b8a6,#0ea5e9); color:#fff; box-shadow:0 8px 40px rgba(20,184,166,0.35);">
                         Pošaljite upit
                         <i class="ph ph-paper-plane-tilt text-xl"></i>
                     </button>
 
                     <!-- Success/Error messages -->
-                    <div id="form-success" class="hidden mt-4 p-4 rounded-xl text-center text-sm font-semibold text-vento-400" style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.2);">
-                        <i class="ph-fill ph-check-circle text-lg mr-2"></i>Hvala! Vaš upit je uspješno poslan. Javit ćemo vam se uskoro.
+                    <div id="form-success"
+                        class="hidden mt-4 p-4 rounded-xl text-center text-sm font-semibold text-vento-400"
+                        style="background:rgba(20,184,166,0.1); border:1px solid rgba(20,184,166,0.2);">
+                        <i class="ph-fill ph-check-circle text-lg mr-2"></i>Hvala! Vaš upit je uspješno poslan. Javit
+                        ćemo vam se uskoro.
                     </div>
-                    <div id="form-error" class="hidden mt-4 p-4 rounded-xl text-center text-sm font-semibold text-red-400" style="background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.2);">
-                        <i class="ph-fill ph-warning-circle text-lg mr-2"></i>Došlo je do greške. Pokušajte ponovo ili nas kontaktirajte putem emaila.
+                    <div id="form-error"
+                        class="hidden mt-4 p-4 rounded-xl text-center text-sm font-semibold text-red-400"
+                        style="background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.2);">
+                        <i class="ph-fill ph-warning-circle text-lg mr-2"></i>Došlo je do greške. Pokušajte ponovo ili
+                        nas kontaktirajte putem emaila.
                     </div>
                 </form>
             </div>
@@ -1127,15 +1438,19 @@
             <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pt-12 border-t border-white/5 text-sm">
                 <div class="md:col-span-2">
                     <!-- Vento Logo SVG -->
-                    <svg viewBox="20 42 420 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-10 w-auto mb-4 hover:opacity-80 transition-opacity" aria-label="Vento Logo">
-                        <circle cx="50" cy="81" r="15" fill="white"/>
-                        <rect x="90" y="60" width="30" height="85" rx="15" transform="rotate(35 90 60)" fill="white"/>
-                        <text x="140" y="125" fill="white" style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 95px; letter-spacing: -3px;">vento</text>
+                    <svg viewBox="20 42 420 112" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="h-10 w-auto mb-4 hover:opacity-80 transition-opacity" aria-label="Vento Logo">
+                        <circle cx="50" cy="81" r="15" fill="white" />
+                        <rect x="90" y="60" width="30" height="85" rx="15" transform="rotate(35 90 60)" fill="white" />
+                        <text x="140" y="125" fill="white"
+                            style="font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 95px; letter-spacing: -3px;">vento</text>
                     </svg>
-                    <p class="text-gray-400 max-w-sm leading-relaxed mb-6">Premium web dizajn i Google optimizacija za lokalne biznise koji žele dominirati na svom tržištu.</p>
-                    
+                    <p class="text-gray-400 max-w-sm leading-relaxed mb-6">Premium web dizajn i Google optimizacija za
+                        lokalne biznise koji žele dominirati na svom tržištu.</p>
+
                     <div class="flex items-center gap-4">
-                        <a href="https://www.instagram.com/vento.hr/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-vento-400 transition-colors" aria-label="Instagram">
+                        <a href="https://www.instagram.com/vento.hr/" target="_blank" rel="noopener noreferrer"
+                            class="text-gray-400 hover:text-vento-400 transition-colors" aria-label="Instagram">
                             <i class="ph ph-instagram-logo text-2xl"></i>
                         </a>
                     </div>
@@ -1146,8 +1461,10 @@
                     <ul class="space-y-2 text-gray-400">
                         <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Landing Stranice</a></li>
                         <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Custom Web Izrada</a></li>
-                        <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Google Business Profile</a></li>
-                        <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Tehničko Održavanje</a></li>
+                        <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Google Business Profile</a>
+                        </li>
+                        <li><a href="#cijene" class="hover:text-vento-400 transition-colors">Tehničko Održavanje</a>
+                        </li>
                     </ul>
                 </div>
 
@@ -1155,7 +1472,8 @@
                     <h4 class="font-bold text-white mb-4">Kontakt</h4>
                     <ul class="space-y-2 text-gray-400">
                         <li class="font-medium text-white">Vedran Brdar</li>
-                        <li><a href="mailto:info@vento.hr" class="hover:text-vento-400 transition-colors">info@vento.hr</a></li>
+                        <li><a href="mailto:info@vento.hr"
+                                class="hover:text-vento-400 transition-colors">info@vento.hr</a></li>
                         <li>Hrvatska</li>
                     </ul>
                 </div>
@@ -1227,65 +1545,65 @@
 
     <!-- Star field -->
     <script>
-    (function() {
-        const canvas = document.getElementById('hero-stars');
-        const ctx = canvas.getContext('2d');
-        let stars = [];
-        const STAR_COUNT = 220;
+        (function () {
+            const canvas = document.getElementById('hero-stars');
+            const ctx = canvas.getContext('2d');
+            let stars = [];
+            const STAR_COUNT = 220;
 
-        function resize() { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; }
+            function resize() { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; }
 
-        function initStars() {
-            stars = [];
-            for (let i = 0; i < STAR_COUNT; i++) {
-                stars.push({
-                    x: Math.random() * canvas.width,
-                    y: Math.random() * canvas.height,
-                    r: Math.random() * 1.2 + 0.2,
-                    opacity: Math.random() * 0.7 + 0.1,
-                    twinkleOffset: Math.random() * Math.PI * 2,
-                    twinkleSpeed: Math.random() * 0.008 + 0.003,
-                });
+            function initStars() {
+                stars = [];
+                for (let i = 0; i < STAR_COUNT; i++) {
+                    stars.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        r: Math.random() * 1.2 + 0.2,
+                        opacity: Math.random() * 0.7 + 0.1,
+                        twinkleOffset: Math.random() * Math.PI * 2,
+                        twinkleSpeed: Math.random() * 0.008 + 0.003,
+                    });
+                }
             }
-        }
 
-        let frame = 0;
-        function draw() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            frame++;
-            stars.forEach(s => {
-                const twinkle = 0.5 + 0.5 * Math.sin(frame * s.twinkleSpeed + s.twinkleOffset);
-                const alpha = s.opacity * (0.4 + 0.6 * twinkle);
-                ctx.beginPath();
-                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(255,255,255,${alpha})`;
-                ctx.fill();
-            });
-            requestAnimationFrame(draw);
-        }
+            let frame = 0;
+            function draw() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                frame++;
+                stars.forEach(s => {
+                    const twinkle = 0.5 + 0.5 * Math.sin(frame * s.twinkleSpeed + s.twinkleOffset);
+                    const alpha = s.opacity * (0.4 + 0.6 * twinkle);
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+                    ctx.fill();
+                });
+                requestAnimationFrame(draw);
+            }
 
-        window.addEventListener('resize', () => { resize(); initStars(); });
-        resize(); initStars(); draw();
-    })();
+            window.addEventListener('resize', () => { resize(); initStars(); });
+            resize(); initStars(); draw();
+        })();
     </script>
 
     <!-- COBE Globe -->
     <script src="./cobe-bundle.js" defer></script>
     <script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const canvas = document.getElementById('globe-canvas');
-        const markersContainer = document.getElementById('globe-markers-container');
-        if (!canvas || !markersContainer || typeof createGlobe === 'undefined') return;
+        document.addEventListener('DOMContentLoaded', function () {
+            const canvas = document.getElementById('globe-canvas');
+            const markersContainer = document.getElementById('globe-markers-container');
+            if (!canvas || !markersContainer || typeof createGlobe === 'undefined') return;
 
-        const SPEED = 0.003;
-        const markers = [
-            { id: 'pulse-1', location: [51.51, -0.13],   delay: 0   },
-            { id: 'pulse-2', location: [40.71, -74.01],  delay: 0.5 },
-            { id: 'pulse-3', location: [35.68, 139.65],  delay: 1   },
-            { id: 'pulse-4', location: [-33.87, 151.21], delay: 1.5 },
-        ];
+            const SPEED = 0.003;
+            const markers = [
+                { id: 'pulse-1', location: [51.51, -0.13], delay: 0 },
+                { id: 'pulse-2', location: [40.71, -74.01], delay: 0.5 },
+                { id: 'pulse-3', location: [35.68, 139.65], delay: 1 },
+                { id: 'pulse-4', location: [-33.87, 151.21], delay: 1.5 },
+            ];
 
-        markersContainer.innerHTML = markers.map(m => `
+            markersContainer.innerHTML = markers.map(m => `
             <div style="
                 position:absolute;
                 position-anchor:--cobe-${m.id};
@@ -1308,151 +1626,173 @@
             </div>
         `).join('');
 
-        let pointerInteracting = null;
-        const dragOffset = { phi: 0, theta: 0 };
-        let phiOffset = 0, thetaOffset = 0, isPaused = false;
+            let pointerInteracting = null;
+            const dragOffset = { phi: 0, theta: 0 };
+            let phiOffset = 0, thetaOffset = 0, isPaused = false;
 
-        canvas.addEventListener('pointerdown', e => {
-            pointerInteracting = { x: e.clientX, y: e.clientY };
-            canvas.style.cursor = 'grabbing';
-            isPaused = true;
-        });
-        window.addEventListener('pointermove', e => {
-            if (!pointerInteracting) return;
-            dragOffset.phi   = (e.clientX - pointerInteracting.x) / 300;
-            dragOffset.theta = (e.clientY - pointerInteracting.y) / 1000;
-        }, { passive: true });
-        window.addEventListener('pointerup', () => {
-            if (pointerInteracting) {
-                phiOffset += dragOffset.phi;
-                thetaOffset += dragOffset.theta;
-                dragOffset.phi = dragOffset.theta = 0;
+            canvas.addEventListener('pointerdown', e => {
+                pointerInteracting = { x: e.clientX, y: e.clientY };
+                canvas.style.cursor = 'grabbing';
+                isPaused = true;
+            });
+            window.addEventListener('pointermove', e => {
+                if (!pointerInteracting) return;
+                dragOffset.phi = (e.clientX - pointerInteracting.x) / 300;
+                dragOffset.theta = (e.clientY - pointerInteracting.y) / 1000;
+            }, { passive: true });
+            window.addEventListener('pointerup', () => {
+                if (pointerInteracting) {
+                    phiOffset += dragOffset.phi;
+                    thetaOffset += dragOffset.theta;
+                    dragOffset.phi = dragOffset.theta = 0;
+                }
+                pointerInteracting = null;
+                canvas.style.cursor = 'grab';
+                isPaused = false;
+            }, { passive: true });
+
+            let globe = null, phi = 0;
+
+            function init() {
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                const wrapper = canvas.parentElement;
+                const width = wrapper ? wrapper.offsetWidth : canvas.offsetWidth;
+                if (width === 0 || globe) return;
+
+                canvas.width = width * dpr;
+                canvas.height = width * dpr;
+                canvas.style.width = width + 'px';
+                canvas.style.height = width + 'px';
+
+                globe = createGlobe(canvas, {
+                    devicePixelRatio: dpr,
+                    width: width * dpr,
+                    height: width * dpr,
+                    phi: 0, theta: 0.2,
+                    dark: 1, diffuse: 1.5,
+                    mapSamples: 16000, mapBrightness: 10,
+                    baseColor: [0.5, 0.5, 0.5],
+                    markerColor: [0.2, 0.8, 0.9],
+                    glowColor: [0.05, 0.05, 0.05],
+                    markerElevation: 0,
+                    markers: markers.map(m => ({ location: m.location, size: 0.025, id: m.id })),
+                    arcs: [], arcColor: [0.3, 0.85, 0.95],
+                    arcWidth: 0.5, arcHeight: 0.25, opacity: 0.7,
+                    onRender(state) {
+                        if (!isPaused) phi += SPEED;
+                        state.phi = phi + phiOffset + dragOffset.phi;
+                        state.theta = 0.2 + thetaOffset + dragOffset.theta;
+                    },
+                });
+
+                setTimeout(() => { canvas.style.opacity = '1'; }, 80);
             }
-            pointerInteracting = null;
-            canvas.style.cursor = 'grab';
-            isPaused = false;
-        }, { passive: true });
 
-        let globe = null, phi = 0;
-
-        function init() {
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            const wrapper = canvas.parentElement;
-            const width = wrapper ? wrapper.offsetWidth : canvas.offsetWidth;
-            if (width === 0 || globe) return;
-
-            canvas.width  = width * dpr;
-            canvas.height = width * dpr;
-            canvas.style.width  = width + 'px';
-            canvas.style.height = width + 'px';
-
-            globe = createGlobe(canvas, {
-                devicePixelRatio: dpr,
-                width: width * dpr,
-                height: width * dpr,
-                phi: 0, theta: 0.2,
-                dark: 1, diffuse: 1.5,
-                mapSamples: 16000, mapBrightness: 10,
-                baseColor: [0.5, 0.5, 0.5],
-                markerColor: [0.2, 0.8, 0.9],
-                glowColor: [0.05, 0.05, 0.05],
-                markerElevation: 0,
-                markers: markers.map(m => ({ location: m.location, size: 0.025, id: m.id })),
-                arcs: [], arcColor: [0.3, 0.85, 0.95],
-                arcWidth: 0.5, arcHeight: 0.25, opacity: 0.7,
-                onRender(state) {
-                    if (!isPaused) phi += SPEED;
-                    state.phi   = phi + phiOffset + dragOffset.phi;
-                    state.theta = 0.2 + thetaOffset + dragOffset.theta;
-                },
-            });
-
-            setTimeout(() => { canvas.style.opacity = '1'; }, 80);
-        }
-
-        if (canvas.offsetWidth > 0) {
-            init();
-        } else {
-            const ro = new ResizeObserver(entries => {
-                if (entries[0]?.contentRect.width > 0) { ro.disconnect(); init(); }
-            });
-            ro.observe(canvas);
-        }
-    });
+            if (canvas.offsetWidth > 0) {
+                init();
+            } else {
+                const ro = new ResizeObserver(entries => {
+                    if (entries[0]?.contentRect.width > 0) { ro.disconnect(); init(); }
+                });
+                ro.observe(canvas);
+            }
+        });
     </script>
 
     <!-- Contact Form AJAX Submission -->
     <script>
-    (function() {
-        const form = document.getElementById('contact-form');
-        if (!form) return;
+        (function () {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
 
-        const submitBtn = form.querySelector('button[type="submit"]');
-        const successMsg = document.getElementById('form-success');
-        const errorMsg = document.getElementById('form-error');
-        const originalBtnText = submitBtn.innerHTML;
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const successMsg = document.getElementById('form-success');
+            const errorMsg = document.getElementById('form-error');
+            const originalBtnText = submitBtn.innerHTML;
 
-        form.addEventListener('submit', async function(e) {
-            e.preventDefault();
+            form.addEventListener('submit', async function (e) {
+                e.preventDefault();
 
-            // Hide previous messages
-            successMsg.classList.add('hidden');
-            errorMsg.classList.add('hidden');
-            successMsg.classList.remove('form-msg-animate');
-            errorMsg.classList.remove('form-msg-animate');
+                // Hide previous messages
+                successMsg.classList.add('hidden');
+                errorMsg.classList.add('hidden');
+                successMsg.classList.remove('form-msg-animate');
+                errorMsg.classList.remove('form-msg-animate');
 
-            // Loading state
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<span class="inline-flex items-center gap-2"><svg class="animate-spin h-5 w-5" viewBox="0 0 24 24" fill="none"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg> Šaljem...</span>';
+                // Loading state
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<span class="inline-flex items-center gap-2"><svg class="animate-spin h-5 w-5" viewBox="0 0 24 24" fill="none"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg> Šaljem...</span>';
 
-            try {
-                const formData = new FormData(form);
-                const response = await fetch(form.action, {
-                    method: 'POST',
-                    body: formData,
-                    headers: { 'Accept': 'application/json' }
-                });
+                try {
+                    const formData = new FormData(form);
+                    const response = await fetch(form.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: { 'Accept': 'application/json' }
+                    });
 
-                if (response.ok) {
-                    successMsg.classList.remove('hidden');
-                    successMsg.classList.add('form-msg-animate');
-                    form.reset();
-                } else {
-                    throw new Error('Form submission failed');
+                    if (response.ok) {
+                        successMsg.classList.remove('hidden');
+                        successMsg.classList.add('form-msg-animate');
+                        form.reset();
+                    } else {
+                        throw new Error('Form submission failed');
+                    }
+                } catch (err) {
+                    errorMsg.classList.remove('hidden');
+                    errorMsg.classList.add('form-msg-animate');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnText;
                 }
-            } catch (err) {
-                errorMsg.classList.remove('hidden');
-                errorMsg.classList.add('form-msg-animate');
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = originalBtnText;
+            });
+        })();
+    </script>
+
+    <!-- Portfolio: iframe scale -->
+    <script>
+        (function () {
+            var IFRAME_WIDTH = 1280;
+            function scaleIframes() {
+                document.querySelectorAll('.portfolio-preview').forEach(function (preview) {
+                    var containerW = preview.offsetWidth;
+                    if (!containerW) return;
+                    var scale = containerW / IFRAME_WIDTH;
+                    var iframe = preview.querySelector('.portfolio-iframe');
+                    if (iframe) {
+                        iframe.style.transform = 'scale(' + scale + ')';
+                        iframe.style.height = Math.ceil(preview.offsetHeight / scale) + 'px';
+                    }
+                });
             }
-        });
-    })();
+            document.addEventListener('DOMContentLoaded', scaleIframes);
+            window.addEventListener('resize', scaleIframes);
+        })();
     </script>
 
     <!-- Pricing buttons → auto-fill service dropdown -->
     <script>
-    (function() {
-        const serviceSelect = document.getElementById('contact-service');
-        if (!serviceSelect) return;
+        (function () {
+            const serviceSelect = document.getElementById('contact-service');
+            if (!serviceSelect) return;
 
-        document.querySelectorAll('.pricing-service-btn').forEach(btn => {
-            btn.addEventListener('click', function(e) {
-                const service = this.getAttribute('data-service');
-                if (service) {
-                    serviceSelect.value = service;
-                    // Brief highlight animation on the select
-                    serviceSelect.style.borderColor = 'rgba(20,184,166,0.6)';
-                    serviceSelect.style.boxShadow = '0 0 0 3px rgba(20,184,166,0.15)';
-                    setTimeout(() => {
-                        serviceSelect.style.borderColor = '';
-                        serviceSelect.style.boxShadow = '';
-                    }, 1500);
-                }
+            document.querySelectorAll('.pricing-service-btn').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    const service = this.getAttribute('data-service');
+                    if (service) {
+                        serviceSelect.value = service;
+                        // Brief highlight animation on the select
+                        serviceSelect.style.borderColor = 'rgba(20,184,166,0.6)';
+                        serviceSelect.style.boxShadow = '0 0 0 3px rgba(20,184,166,0.15)';
+                        setTimeout(() => {
+                            serviceSelect.style.borderColor = '';
+                            serviceSelect.style.boxShadow = '';
+                        }, 1500);
+                    }
+                });
             });
-        });
-    })();
+        })();
     </script>
 </body>
+
 </html>
